@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌙 Eid Al-Adha Mubarak
 
-# Run and deploy your AI Studio app
+A simple and elegant Eid al-Adha greeting website built with React and Vite.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/9354093c-d929-4abc-ae30-cf0491ac575e
+- Arabic & Turkish language support
+- Smooth glowing animations
+- Responsive design
+- Minimal dark aesthetic
 
-## Run Locally
+## 🚀 Run Locally
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev
+```
 
+## 🏗️ Build
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm run build
+```
+
+## 🌐 Live Demo
+
+https://eiduladhaa.netlify.app/
+
+## 🛠️ Tech Stack
+
+- React
+- TypeScript
+- Vite
+
+## 👨‍💻 Author
+
+Muhammed Emin
+
+GitHub:
+https://github.com/4min-prog
