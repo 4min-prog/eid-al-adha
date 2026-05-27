@@ -1,0 +1,6 @@
+{
+  "name": "Eid Al-Adha 3D",
+  "description": "تجربة ثلاثية الأبعاد بسيطة وسينمائية لتهنئة عيد الأضحى المبارك",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
